@@ -33,6 +33,12 @@ namespace Calculator
                         }
                         break;
                     case "2":
+                        if (TryReadNumber("Введите первое число: ", out double a2) &&
+                            TryReadNumber("Введите второе число: ", out double b2))
+                        {
+                            Console.WriteLine($"Результат: {Subtract(a2, b2)}");
+                        }
+                        break;
                     case "3":
                     case "4":
                         Console.WriteLine("Функция ещё не реализована");
