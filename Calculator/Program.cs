@@ -1,0 +1,43 @@
+﻿using System.Globalization;
+
+namespace Calculator
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            while (true)
+            {
+                Console.WriteLine("... Calculator ...");
+                Console.WriteLine("1. Сложение");
+                Console.WriteLine("2. Вычитание");
+                Console.WriteLine("3. Умножение");
+                Console.WriteLine("4. Деление");
+                Console.WriteLine("0. Выход");
+                Console.Write("Выберите действие: ");
+
+                string? choice = Console.ReadLine()?.Trim();
+
+                if (choice == "0")
+                {
+                    break;
+                }
+
+                switch (choice)
+                {
+                    case "1":
+                    case "2":
+                    case "3":
+                    case "4":
+                        Console.WriteLine("Функция ещё не реализована");
+                        break;
+                    default:
+                        Console.WriteLine("Ошибка: неверный пункт меню.");
+                        break;
+                }
+
+                Console.WriteLine();
+            }
+        }
+    }
+}
