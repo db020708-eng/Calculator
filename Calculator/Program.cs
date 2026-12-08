@@ -39,5 +39,24 @@ namespace Calculator
                 Console.WriteLine();
             }
         }
+        static bool TryReadNumber(string prompt, out double number)
+        {
+            Console.Write(prompt);
+            string? input = Console.ReadLine();
+            if (input != null && double.TryParse(
+                input.Trim().Replace(',', '.'),
+                NumberStyles.Float,
+                CultureInfo.InvariantCulture,
+                out number))
+            {
+                return true;
+            }
+
+            Console.WriteLine("Ошибка: введите корректное число.");
+            number = 0;
+            return false;
+        }
+
+        static double Add(double a, double b) => a + b;
     }
 }
