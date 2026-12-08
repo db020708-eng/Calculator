@@ -40,6 +40,12 @@ namespace Calculator
                         }
                         break;
                     case "3":
+                        if (TryReadNumber("Введите первое число: ", out double a3) &&
+                            TryReadNumber("Введите второе число: ", out double b3))
+                        {
+                            Console.WriteLine($"Результат: {Multiply(a3, b3)}");
+                        }
+                        break;
                     case "4":
                         Console.WriteLine("Функция ещё не реализована");
                         break;
@@ -68,5 +74,6 @@ namespace Calculator
 
         static double Add(double a, double b) => a + b;
         static double Subtract(double a, double b) => a - b;
+        static double Multiply(double a, double b) => a * b;
     }
 }
