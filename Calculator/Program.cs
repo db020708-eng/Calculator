@@ -75,5 +75,14 @@ namespace Calculator
         static double Add(double a, double b) => a + b;
         static double Subtract(double a, double b) => a - b;
         static double Multiply(double a, double b) => a * b;
+        static double? Divide(double a, double b)
+        {
+            if (b == 0)
+            {
+                return null;
+            }
+
+            return a / b;
+        }
     }
 }
