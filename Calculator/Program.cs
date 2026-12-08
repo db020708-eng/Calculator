@@ -26,13 +26,16 @@ namespace Calculator
                 switch (choice)
                 {
                     case "1":
+                        if (TryReadNumber("Введите первое число: ", out double a1) &&
+                            TryReadNumber("Введите второе число: ", out double b1))
+                        {
+                            Console.WriteLine($"Результат: {Add(a1, b1)}");
+                        }
+                        break;
                     case "2":
                     case "3":
                     case "4":
                         Console.WriteLine("Функция ещё не реализована");
-                        break;
-                    default:
-                        Console.WriteLine("Ошибка: неверный пункт меню.");
                         break;
                 }
 
