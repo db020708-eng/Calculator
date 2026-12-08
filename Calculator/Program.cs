@@ -47,7 +47,19 @@ namespace Calculator
                         }
                         break;
                     case "4":
-                        Console.WriteLine("Функция ещё не реализована");
+                        if (TryReadNumber("Введите первое число: ", out double a4) &&
+                            TryReadNumber("Введите второе число: ", out double b4))
+                        {
+                            double? quotient = Divide(a4, b4);
+                            if (quotient.HasValue)
+                            {
+                                Console.WriteLine($"Результат: {quotient.Value}");
+                            }
+                            else
+                            {
+                                Console.WriteLine("Ошибка: деление на ноль невозможно.");
+                            }
+                        }
                         break;
                 }
 
